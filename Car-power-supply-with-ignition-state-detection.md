@@ -1,0 +1,1 @@
+If you want to control power-up and shutdown of the Raspberry PI based on the ignition state, take a look at the [Blue Wave Studio car power supply](https://bluewavestudio.io/index.php/bluewave-shop).
